@@ -1,0 +1,175 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  font-family: 'Segoe UI';
+  margin: 0;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  animation: fadeIn 0.5s ease;
+}
+
+.login-card input {
+  width: 90%;
+  margin: 8px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  background: #4CAF50;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #45a049;
+}
+
+.logout {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: red;
+}
+
+/* Navigation */
+nav {
+  text-align: center;
+  margin: 20px;
+}
+
+nav button {
+  background: #2196f3;
+}
+
+.active {
+  background: #0b79d0;
+}
+
+/* Sections */
+.section {
+  display: flex;
+  justify-content: center;
+}
+
+/* Courses */
+.course {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+/* Progress */
+.progress-bar {
+  width: 100%;
+  background: #ddd;
+  height: 10px;
+  border-radius: 5px;
+}
+
+.progress {
+  height: 10px;
+  width: 0%;
+  background: #4CAF50;
+}
+
+/* Quiz */
+.quiz-btn {
+  display: block;
+  width: 100%;
+}
+
+/* Certificate */
+.cert {
+  background: #fff3cd;
+  border: 2px solid #ffc107;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {opacity:0; transform: translateY(10px);}
+  to {opacity:1; transform: translateY(0);}
+}
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #1e1e2f;
+  color: white;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* VIDEO LAYOUT */
+.video-container {
+  display: flex;
+  gap: 20px;
+  width: 80%;
+}
+
+.video-player {
+  flex: 2;
+}
+
+.video-list {
+  flex: 1;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.video-item {
+  padding: 10px;
+  margin: 8px 0;
+  background: #f1f1f1;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.video-item:hover {
+  background: #2196f3;
+  color: white;
+}
+
+/* CARDS IMPROVED */
+.card {
+  width: 350px;
+}
+
+/* NAV IMPROVED */
+nav button {
+  font-weight: bold;
+}

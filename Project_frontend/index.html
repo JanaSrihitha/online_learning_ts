@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Online Learning Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage" class="center">
+  <div class="card login-card">
+    <h2>🔐 Student Login</h2>
+
+    <input type="text" id="studentId" placeholder="Student ID">
+    <input type="text" id="username" placeholder="Enter your name">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+    <p id="loginError"></p>
+  </div>
+</div>
+
+<!-- MAIN APP -->
+ <header class="header">
+  <h1>🎓 LearnHub</h1>
+  <div class="user-info">
+    <span id="welcomeUser"></span>
+    <button class="logout" onclick="logout()">Logout</button>
+  </div>
+</header>
+<div id="mainApp" style="display:none;">
+
+<h1>🎓 Online Learning Platform</h1>
+<h3 id="welcomeUser"></h3>
+<button class="logout" onclick="logout()">Logout</button>
+
+<nav>
+  <button class="active" onclick="showSection('courses', this)">Courses</button>
+  <button onclick="showSection('enrolled', this)">Enrolled</button>
+  <button onclick="showSection('video', this)">Video</button>
+  <button onclick="showSection('quiz', this)">Quiz</button>
+</nav>
+
+<!-- COURSES -->
+<div id="courses" class="section">
+  <div class="card">
+    <h2>📚 Courses</h2>
+
+    <div class="course">
+      <p>Angular Basics</p>
+      <button onclick="enroll('Angular Basics')">Enroll</button>
+    </div>
+
+    <div class="course">
+      <p>JavaScript Fundamentals</p>
+      <button onclick="enroll('JavaScript Fundamentals')">Enroll</button>
+    </div>
+
+    <div class="course">
+      <p>Web Development</p>
+      <button onclick="enroll('Web Development')">Enroll</button>
+    </div>
+  </div>
+</div>
+
+<!-- ENROLLED -->
+<div id="enrolled" class="section" style="display:none;">
+  <div class="card">
+    <h2>✅ Enrolled Courses</h2>
+    <ul id="enrolledList"></ul>
+  </div>
+</div>
+
+<!-- VIDEO -->
+<!-- VIDEO -->
+<div id="video" class="section" style="display:none;">
+  <div class="video-container">
+
+    <!-- Video Player -->
+    <div class="video-player">
+      <iframe id="videoFrame" width="100%" height="250"
+        src="https://www.youtube.com/embed/Ke90Tje7VS0"
+        allowfullscreen></iframe>
+
+      <div class="progress-bar">
+        <div id="bar" class="progress"></div>
+      </div>
+
+      <p><span id="progress">0</span>% Completed</p>
+      <button onclick="simulateProgress()">Track Progress</button>
+    </div>
+
+    <!-- Video List -->
+    <div class="video-list">
+      <h3>📺 Course Videos</h3>
+
+      <div onclick="playVideo('Ke90Tje7VS0')" class="video-item">
+        Angular Intro
+      </div>
+
+      <div onclick="playVideo('3PHXvlpOkf4')" class="video-item">
+        JavaScript Basics
+      </div>
+
+      <div onclick="playVideo('PkZNo7MFNFg')" class="video-item">
+        Full Web Dev Course
+      </div>
+
+      <div onclick="playVideo('rfscVS0vtbw')" class="video-item">
+        Python for Beginners
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- QUIZ -->
+<div id="quiz" class="section" style="display:none;">
+  <div class="card">
+    <h2>🧠 Quiz</h2>
+
+    <p id="timer"></p>
+    <p id="question"></p>
+
+    <button class="quiz-btn" onclick="checkAnswer(0)"></button>
+    <button class="quiz-btn" onclick="checkAnswer(1)"></button>
+    <button class="quiz-btn" onclick="checkAnswer(2)"></button>
+
+    <p id="result"></p>
+    <button onclick="nextQuestion()">Next</button>
+  </div>
+</div>
+
+<!-- CERTIFICATE -->
+<div id="certificate" class="section" style="display:none;">
+  <div class="card cert">
+    <h2>🏆 Certificate</h2>
+    <p id="certText"></p>
+  </div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
